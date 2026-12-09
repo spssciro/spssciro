@@ -18,14 +18,3 @@ jobs:
           base: ""
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
-      - uses: lowlighter/metrics@latest
-        with:
-          filename: metrics.plugin.habits.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          base: ""
-          plugin_habits: yes
-          plugin_habits_days: 30
-          plugin_habits_from: 1000
-          plugin_habits_facts: yes
-          plugin_habits_charts: yes
-          config_timezone: America/New_York

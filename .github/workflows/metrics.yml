@@ -1,8 +1,9 @@
 name: Metrics
 on:
-  schedule: [{ cron: "0 6 * * *" }] # daily at 06:00 UTC
+  # Paused: the built-in token stopped returning org contributions.
+  # Re-enable the schedule once an SSO-authorized METRICS_TOKEN is in place.
+  # schedule: [{ cron: "0 6 * * *" }]
   workflow_dispatch:
-  push: { branches: ["main", "master"] }
 
 permissions:
   contents: write
